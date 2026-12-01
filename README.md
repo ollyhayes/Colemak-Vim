@@ -7,7 +7,7 @@
 > "vim.langmap": "nekijlNEKIJL;jknleiJKNLEI"
 > ```
 >
-> **Note**: with Colmak-Vim custom key bindings worked on the colmak keys, but now they work on the qwerty keys. For example, "Shift+I goes to end of line" was `"before": ["I"], "after: ["$"]` and now needs to be `"before": ["L"], "after: ["$"]`.
+> **Note**: with Colemak-Vim custom key bindings worked on the colemak keys, but now they work on the qwerty keys. For example, "Shift+I goes to end of line" was `"before": ["I"], "after: ["$"]` and now needs to be `"before": ["L"], "after: ["$"]`.
 
 ## Colemak-Vim
 
@@ -24,7 +24,7 @@ This is a fork of [VSCodeVim](https://github.com/VSCodeVim/Vim) that remaps the 
 
 Find this version:
 * On github: https://github.com/ollyhayes/Colemak-Vim
-* On the marketplace: https://marketplace.visualstudio.com/items?itemName=ollyhayes.colmak-vim
+* On the marketplace: https://marketplace.visualstudio.com/items?itemName=ollyhayes.colemak-vim
 
 For bugs that appear to come from these remappings (I don't use all the features myself so there's a good chance I miss something), feel free to open an [issue](https://github.com/ollyhayes/Colemak-Vim/issues/new/choose) in this repository. Or even better, a pull request.
 
